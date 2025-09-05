@@ -1,0 +1,296 @@
+/* ================== Body & Font ================== */
+body {
+  font-family: 'Mali', cursive;
+  background-color: #fff8f0;
+  color: #5a4231;
+}
+
+/* ================== Hero Section ================== */
+.hero {
+  background-image: url('img/bg.jpg'); /* ภาพพื้นหลังหน้าแรก */
+  background-size: cover;
+  background-position: center;
+  color: #3e2c20;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-family: 'Mali', cursive;
+  font-weight: bold;
+}
+
+/* ================== ปุ่ม (Buttons) ================== */
+.btn-cozy {
+  background-color: #f7c59f;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+}
+
+.btn-cozy:hover {
+  background-color: #f6b882;
+}
+
+.btn-add {
+  background-color: #f7c59f;
+  border: none;
+  border-radius: 20px;
+}
+
+.btn-add:hover {
+  background-color: #f6b882;
+}
+
+/* ================== การ์ดสินค้า (Product Card) ================== */
+.product-card {
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ================== โลโก้ (Logo) ================== */
+.img-logo {
+  width: 100%;
+  height: auto;
+  max-width: 300px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+  /* box-shadow: 0 0 10px rgba(0,0,0,0.1); */ /* ลบเงารอบโลโก้ */
+}
+
+/* ================== รูปใน Navbar ================== */
+.img-navbar {
+  width: 400px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+
+
+/* ================== รูปสินค้า (Product Image) ================== */
+.img-product {
+  width: 50%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ================== กล่องตะกร้าสินค้า (Cart) ================== */
+.cart {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffefd5;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ================== ฟอร์มและ Login ================== */
+.form-container {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-box {
+  max-width: 400px;
+  margin: auto;
+  margin-top: 100px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ================== ตารางแสดงออเดอร์ (Order Table) ================== */
+.order-table {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+/* ================== การ์ดออเดอร์ (Order Card) ================== */
+.order-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ================== ส่วน About ================== */
+.about-section {
+  background-color: #fff0e5;
+  padding: 3rem 1rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #a0522d;
+}
+
+.about-section p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+}
+
+.info-line {
+  margin-top: 1.5rem;
+  font-weight: bold;
+  color: #6b3e26;
+}
+
+/* ================== ส่วน Upload สลิป ================== */
+.bank-number, .qr-code, .slip-upload {
+  display: none;
+  margin-top: 15px;
+}
+
+.qr-code img, #slip-preview {
+  width: 200px;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* ================== Nav Tabs ================== */
+.nav-tabs .nav-link.active {
+  background-color: #ffc;
+  border-color: #dee2e6 #dee2e6 #fff;
+}
+
+/* ================== อื่น ๆ ================== */
+.txt-ct {
+  align-items: center;
+  padding: 10px;
+}
+
+.table {
+  align-items: center;
+}
+.footer {
+    background-color: #2c2c2c;
+    color: white;
+    padding: 30px 20px 10px;
+    font-family: 'Prompt', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer h3, 
+.footer h4 {
+    margin-bottom: 15px;
+    color: #ffcc66;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin: 8px 0;
+}
+
+.footer-links ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #ffcc66;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 10px;
+}
+
+/* Grid สำหรับเมนู */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 คอลัมน์ */
+  gap: 20px; /* ช่องว่างระหว่าง card */
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+
+/* สลับสีพื้นหลังแต่ละหมวดหมู่ */
+.menu-grid:nth-of-type(odd) {
+  background-color: #fff7f0;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.menu-grid:nth-of-type(even) {
+  background-color: #f0f7ff;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+/* Card hover effect */
+.menu-grid .card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-grid .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Animation เมื่อ scroll */
+.menu-grid.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 คอลัมน์ tablet */
+  }
+}
+
+@media (max-width: 576px) {
+  .menu-grid {
+    grid-template-columns: 1fr; /* 1 คอลัมน์ มือถือ */
+  }
+}
